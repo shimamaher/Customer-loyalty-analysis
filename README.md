@@ -1,6 +1,6 @@
-Online Sales Data Analysis 📊
+Online Sales Data Analysis 
 Eine Python-Anwendung zur Analyse von Online-Verkaufsdaten mit Fokus auf Kundenloyalität, zeitliche Kaufmuster und Produktperformance.
-📋 Inhaltsverzeichnis
+ Inhaltsverzeichnis
 
 Über das Projekt
 Features
@@ -11,7 +11,7 @@ Projektstruktur
 Ausgabe
 Datenformat
 
-🎯 Über das Projekt
+ Über das Projekt
 Dieses Projekt analysiert Online-Verkaufsdaten und erstellt umfassende Berichte über:
 
 Kundenloyalität (RFM-Analyse mit Bronze/Silver/Gold-Segmenten)
@@ -19,32 +19,32 @@ Zeitliche Kaufmuster (nach Stunde, Wochentag, Monat)
 Produktperformance (Top 10 meistverkaufte Produkte)
 Statistische Zusammenfassungen pro Kundensegment
 
-✨ Features
+ Features
 Datenverarbeitung
 
-✅ Automatische Datenbereinigung und Validierung
-✅ Konvertierung von Datumsformaten und Datentypen
-✅ Filterung ungültiger Einträge (negative Werte, fehlende IDs)
+ Automatische Datenbereinigung und Validierung
+ Konvertierung von Datumsformaten und Datentypen
+ Filterung ungültiger Einträge (negative Werte, fehlende IDs)
 
 Analysen
 
-📊 RFM-Analyse: Recency, Frequency, Monetary
-🏆 Kundensegmentierung: Bronze, Silver, Gold
-⏰ Zeitanalyse: Beste Verkaufsstunden, -tage und -monate
-🛍️ Produktanalyse: Top-Seller Identifikation
+ RFM-Analyse: Recency, Frequency, Monetary
+ Kundensegmentierung: Bronze, Silver, Gold
+ Zeitanalyse: Beste Verkaufsstunden, -tage und -monate
+ Produktanalyse: Top-Seller Identifikation
 
 Visualisierungen
 
-📈 8 interaktive Plots zur Datenvisualisierung
-🎨 Farbcodierte Kundensegmente
-📉 Histogramme und Balkendiagramme
+ 8 interaktive Plots zur Datenvisualisierung
+ Farbcodierte Kundensegmente
+ Histogramme und Balkendiagramme
 
-🔧 Voraussetzungen
+ Voraussetzungen
 
 Python 3.7 oder höher
 pip (Python Package Manager)
 
-📦 Installation
+ Installation
 1. Repository klonen oder Datei herunterladen
 bash# Falls Git verwendet wird
 git clone <repository-url>
@@ -55,7 +55,7 @@ Oder mit requirements.txt (falls vorhanden):
 bashpip install -r requirements.txt
 3. Daten vorbereiten
 Stellen Sie sicher, dass die Datei online_sales_data.csv im gleichen Verzeichnis wie das Skript liegt.
-🚀 Verwendung
+ Verwendung
 Einfache Ausführung
 bashpython sales_analysis.py
 Beispiel mit eigener Datei
@@ -82,7 +82,7 @@ ZEITLICHE KAUFMUSTER
 [*] Beste Verkaufsstunde: 12:00 Uhr (3087 Bestellungen)
 [*] Bester Verkaufsmonat: Nov (2749 Bestellungen)
 ============================================================
-📁 Projektstruktur
+ Projektstruktur
 projekt-ordner/
 │
 ├── sales_analysis.py          # Hauptskript
@@ -92,7 +92,7 @@ projekt-ordner/
 Code-Struktur
 Das Skript ist modular aufgebaut:
 Funktion/KlasseBeschreibungdatei_laden()Lädt CSV-Datei mit UTF-8 Encodingdaten_saeubern()Bereinigt Daten (NA-Werte, negative Zahlen)zeitliche_merkmale_hinzufuegen()Extrahiert Jahr, Monat, Wochentag, StundeKundenLoyalitaetKlasse für RFM-Analyse und Segmentierungkaufmuster_zeitlich_analysieren()Analysiert zeitliche Verkaufsmustertop_produkte_analysieren()Identifiziert Top-Sellerplot_kundenloyalitaet()Erstellt 4 Plots zur Kundenloyalitätplot_zeitliche_muster()Erstellt 4 Plots zu zeitlichen Mustern
-📊 Ausgabe
+ Ausgabe
 Visualisierungen
 Fenster 1: Kundenloyalität Analyse
 
@@ -118,7 +118,7 @@ Durchschnittlicher Umsatz pro Kunde
 Top 20 loyalste Kunden
 Detaillierte Statistik nach Loyalitätssegment
 
-📄 Datenformat
+ Datenformat
 Erforderliche CSV-Spalten
 Die Eingabedatei muss folgende Spalten enthalten:
 SpalteTypBeschreibungCustomerIDIntegerEindeutige Kunden-IDInvoiceNoStringBestellnummerInvoiceDateStringDatum im Format DD.MM.YYYY HH:MMQuantityIntegerBestellmenge (positiv)UnitPriceFloatEinzelpreis (positiv)DescriptionStringProduktbeschreibung
@@ -132,7 +132,7 @@ Trennzeichen: Semikolon (;)
 Dezimaltrennzeichen: Komma (,)
 Encoding: UTF-8
 
-🔍 RFM-Analyse Erklärung
+ RFM-Analyse Erklärung
 Das Projekt verwendet die RFM-Methode zur Kundensegmentierung:
 
 R (Recency): Tage seit dem letzten Kauf (niedriger = besser)
@@ -142,11 +142,11 @@ M (Monetary): Gesamtumsatz des Kunden (höher = besser)
 Segmentierung
 Kunden werden basierend auf Frequency in drei Segmente eingeteilt:
 
-🥉 Bronze: Untere 33% (Gelegenheitskäufer)
-🥈 Silver: Mittlere 33% (Regelmäßige Kunden)
-🥇 Gold: Obere 33% (Treueste Kunden)
+ Bronze: Untere 33% (Gelegenheitskäufer)
+ Silver: Mittlere 33% (Regelmäßige Kunden)
+ Gold: Obere 33% (Treueste Kunden)
 
-💡 Anpassungsmöglichkeiten
+ Anpassungsmöglichkeiten
 Top-Produkte Anzahl ändern
 pythontop_10_produkte = top_produkte_analysieren(df, anzahl=20)  # Für Top 20
 Andere Datei laden
@@ -157,14 +157,14 @@ python# Für 4 Segmente statt 3:
 q25 = self.loyalitaet_tabelle['Frequency'].quantile(0.25)
 q50 = self.loyalitaet_tabelle['Frequency'].quantile(0.50)
 q75 = self.loyalitaet_tabelle['Frequency'].quantile(0.75)
-📝 Hinweise
+ Hinweise
 
 Das Programm filtert automatisch ungültige Daten (negative Werte, fehlende IDs)
 Visualisierungen werden in separaten Fenstern angezeigt
 Die Ausführung kann je nach Datengröße einige Sekunden dauern
 Bei sehr großen Dateien (>1 Million Zeilen) kann die Verarbeitung länger dauern
 
-🐛 Troubleshooting
+ Troubleshooting
 Problem: UnicodeDecodeError
 Lösung: Überprüfen Sie das Encoding Ihrer CSV-Datei. Falls UTF-8 nicht funktioniert:
 pythondf = datei_laden('online_sales_data.csv')  # In Funktion encoding ändern
@@ -181,14 +181,15 @@ cd   # Windows
 # Dateien auflisten
 ls   # Linux/Mac
 dir  # Windows
-📧 Support
+ Support
 Bei Fragen oder Problemen:
 
 Überprüfen Sie die Fehlermeldung in der Konsole
 Stellen Sie sicher, dass alle Voraussetzungen erfüllt sind
 Prüfen Sie das CSV-Datenformat
 
-📄 Lizenz
+ Lizenz
 Dieses Projekt steht unter der MIT-Lizenz - siehe LICENSE Datei für Details.
 
-Entwickelt mit Python 🐍 | Analyse mit Pandas 🐼 | Visualisierung mit Matplotlib 📊
+
+Entwickelt mit Python  | Analyse mit Pandas  | Visualisierung mit Matplotlib 
